@@ -1,0 +1,22 @@
+[
+  {"question": "What does error E-5003 mean on the lab server?", "relevant_keyword": "E-5003"},
+  {"question": "What should I do if I get E-4012?", "relevant_keyword": "E-4012"},
+  {"question": "Which form do I fill to get an account on dsl-gpu01?", "relevant_keyword": "LAB-ACC-2"},
+  {"question": "On which port do I SSH into the GPU server?", "relevant_keyword": "port 2222"},
+  {"question": "How many GPUs can one student use at the same time?", "relevant_keyword": "at most 2 GPUs"},
+  {"question": "What happens if my attendance is too low?", "relevant_keyword": "below 80 percent"},
+  {"question": "How much marks are deducted for submitting an assignment late?", "relevant_keyword": "10 percent of its marks"},
+  {"question": "Can I submit one assignment late without penalty?", "relevant_keyword": "grace token"},
+  {"question": "What is policy DC-17 about?", "relevant_keyword": "DC-17"},
+  {"question": "How much weight does the final exam have in the grade?", "relevant_keyword": "final exam carries 35 percent"},
+  {"question": "Why does a model perform well on training data but badly on new data?", "relevant_keyword": "learns the noise"},
+  {"question": "Which regularization method can make some weights exactly zero?", "relevant_keyword": "exactly to zero"},
+  {"question": "How does k-fold cross validation work?", "relevant_keyword": "k minus 1 folds"},
+  {"question": "Should I use mean or median to fill missing values when there are outliers?", "relevant_keyword": "median is preferred"},
+  {"question": "Which scaler is robust to outliers?", "relevant_keyword": "RobustScaler"},
+  {"question": "How do I deal with a categorical column that has thousands of unique values like city names?", "relevant_keyword": "target encoding"},
+  {"question": "What is the IQR rule for finding outliers?", "relevant_keyword": "1.5 times IQR"},
+  {"question": "Why is accuracy a bad metric when classes are imbalanced?", "relevant_keyword": "majority class"},
+  {"question": "How is mean reciprocal rank calculated?", "relevant_keyword": "Mean Reciprocal Rank"},
+  {"question": "When is a precision-recall curve better than ROC?", "relevant_keyword": "PR-AUC"}
+]

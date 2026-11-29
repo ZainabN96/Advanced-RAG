@@ -1,0 +1,23 @@
+question,Vector only (baseline),Hybrid (BM25+Vector+RRF),Hybrid + Re-rank
+What does error E-5003 mean on the lab server?,2,1,1
+What should I do if I get E-4012?,1,1,1
+Which form do I fill to get an account on dsl-gpu01?,1,1,1
+On which port do I SSH into the GPU server?,3,2,1
+How many GPUs can one student use at the same time?,3,1,1
+What happens if my attendance is too low?,1,1,1
+How much marks are deducted for submitting an assignment late?,2,1,1
+Can I submit one assignment late without penalty?,1,1,1
+What is policy DC-17 about?,1,1,1
+How much weight does the final exam have in the grade?,1,1,1
+Why does a model perform well on training data but badly on new data?,1,1,1
+Which regularization method can make some weights exactly zero?,1,1,1
+How does k-fold cross validation work?,1,1,1
+Should I use mean or median to fill missing values when there are outliers?,1,1,1
+Which scaler is robust to outliers?,2,3,1
+How do I deal with a categorical column that has thousands of unique values like city names?,1,1,1
+What is the IQR rule for finding outliers?,1,1,1
+Why is accuracy a bad metric when classes are imbalanced?,1,1,1
+How is mean reciprocal rank calculated?,1,1,1
+When is a precision-recall curve better than ROC?,1,1,1
+Hit@4,1.00,1.00,1.00
+MRR,0.858,0.942,1.000
